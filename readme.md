@@ -1,4 +1,4 @@
 ## Hello, Git
-
-Welcome to Git
-## Msg from developer Gtka
+Welcome to Git !! 
+May you have a pleasant experience!
+## Msg from developer Jrdevl
