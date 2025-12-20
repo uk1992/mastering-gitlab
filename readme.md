@@ -2,4 +2,8 @@
 
 Welcome to Git-Merge!!
 
-These are the changes made by an experienced developer
+Further more changes.
+
+These are the changes made by an experienced developer.
+
+Further changes made - now by our own expert developer.
